@@ -1,7 +1,7 @@
 # CytoLab – pliki do pobrania (wersja testowa)
 
 Program do analizy danych z cytometrii przepływowej (pliki FCS): przegląd próbek i kanałów, kompensacja,
-mapa bramkowania z galerią wykresów, wspólne i własne bramki, klastry (FlowSOM) i mapa UMAP, porównanie
+mapa bramkowania z galerią wykresów, wspólne i własne bramki, klastry i mapa UMAP, porównanie
 histogramów prób i kontroli na wspólnej skali, statystyki z eksportem do Excela (z arkuszem „Metody”) i pełny
 dziennik operacji.
 
@@ -17,7 +17,7 @@ To repozytorium zawiera **tylko gotowe programy** do pobrania – bez kodu źró
 i plików eksportu · każda operacja trafia do dziennika · arkusz „Metody” w eksporcie opisuje próbki (z sumą SHA-256),
 kompensację, bramki, przekształcenia osi i definicje miar.
 
-To **wersja testowa** – wyniki warto porównać z dotychczasowym programem (np. FlowJo), zanim trafią do publikacji.
+To **wersja testowa** – wyniki warto porównać z dotychczasową analizą, zanim trafią do publikacji.
 
 ---
 
